@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"mondi","version":"1.0.0","name":"Mondi Client","environment":"client",
+"entrypoints":{"client":["mondi.Mondi"]},"mixins":["mondi.mixins.json"],
+"depends":{"minecraft":"1.21.4","fabric-api":"*","fabricloader":">=0.16.0"}}
